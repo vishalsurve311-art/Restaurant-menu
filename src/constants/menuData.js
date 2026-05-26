@@ -1,0 +1,120 @@
+// ── Menu Data ─────────────────────────────────────────────────────────────────
+export const menuData = {
+  bestsellers: {
+    label: "⭐ Bestsellers",
+    emoji: "⭐",
+    color: "#D2042D",
+    gradient: "linear-gradient(135deg, #D2042D 0%, #ff4d6d 100%)",
+    items: [
+      { name: "Maggi", price: 60, desc: "Classic comfort bowl" },
+      { name: "Burger", price: 90, desc: "Our signature smash burger" },
+      { name: "Paav Bhaji", price: 80, desc: "Mumbai street style" },
+      { name: "Soda", price: 40, desc: "Refreshing fizz" },
+      { name: "Tea", price: 20, desc: "Cutting chai vibes" },
+    ],
+  },
+  marathi: {
+    label: "Something Marathi",
+    emoji: "🍛",
+    color: "#fb923c",
+    gradient: "linear-gradient(135deg, #fb923c 0%, #f59e0b 100%)",
+    items: [
+      { name: "Vada Paav", price: 30, desc: "Mumbai's soul food" },
+      { name: "Misal Paav", price: 60, desc: "Spicy, tangy, legendary" },
+      { name: "Chicken Paav", price: 80, desc: "Juicy chicken stuffed paav" },
+    ],
+  },
+  ogs: {
+    label: "The OG's",
+    emoji: "🔥",
+    color: "#ff4d6d",
+    gradient: "linear-gradient(135deg, #ff4d6d 0%, #a855f7 100%)",
+    items: [
+      { name: "Paav Bhaji", price: 80, desc: "Classic butter paav bhaji" },
+      { name: "Amul Butter Paav Bhaji", price: 95, desc: "Extra Amul butter drizzle" },
+      { name: "Cheese Paav Bhaji", price: 100, desc: "Loaded with melted cheese" },
+      { name: "Maggi", price: 60, desc: "Classic noodle comfort" },
+      { name: "Spicy Maggi", price: 65, desc: "Turn up the heat 🌶️" },
+      { name: "Cheesey Maggi", price: 75, desc: "Gooey cheese on top" },
+      { name: "Hot Chocolate", price: 70, desc: "Rich cocoa warmth" },
+      { name: "Jumbo Coffee", price: 80, desc: "Big sip energy ☕" },
+      { name: "Coffee", price: 50, desc: "Your daily fix" },
+      { name: "Tea", price: 20, desc: "Cutting chai vibes" },
+      { name: "Soda", price: 40, desc: "Classic fizz" },
+      { name: "Digestive Soda", price: 45, desc: "After-meal refresher" },
+      { name: "Extra Butter Paav", price: 20, desc: "Because butter makes it better" },
+    ],
+  },
+  milkshakes: {
+    label: "Milkshakes",
+    emoji: "🥤",
+    color: "#b00325",
+    gradient: "linear-gradient(135deg, #b00325 0%, #60a5fa 100%)",
+    items: [
+      { name: "Mango Shake", price: 80, desc: "Summer in a glass 🥭" },
+      { name: "Strawberry Shake", price: 80, desc: "Sweet berry bliss 🍓" },
+      { name: "Butterscotch Shake", price: 85, desc: "Caramel dream" },
+      { name: "Oreo Shake", price: 90, desc: "Crush it like your exams" },
+      { name: "Cold Coffee", price: 70, desc: "Chilled caffeine fix" },
+      { name: "Cold Coffee with Ice Cream", price: 90, desc: "Affogato vibes ✨" },
+    ],
+  },
+  milkboba: {
+    label: "Milk Boba",
+    emoji: "🧋",
+    color: "#34d399",
+    gradient: "linear-gradient(135deg, #34d399 0%, #b00325 100%)",
+    items: [
+      { name: "Chocolate Boba", price: 100, desc: "Chocolatey & chewy 🍫" },
+      { name: "Coffee Boba", price: 100, desc: "Caffeinated pearls ☕" },
+      { name: "Nutella Boba", price: 110, desc: "Hazelnut heaven" },
+      { name: "Strawberry Boba", price: 100, desc: "Berry good bubble tea 🍓" },
+    ],
+  },
+  soda: {
+    label: "Soda",
+    emoji: "🫧",
+    color: "#38bdf8",
+    gradient: "linear-gradient(135deg, #38bdf8 0%, #4ade80 100%)",
+    items: [
+      { name: "Guava Soda", price: 50, desc: "Tropical fizz 🍈" },
+      { name: "Jeera Soda", price: 45, desc: "Desi digestive delight" },
+      { name: "Blueberry Soda", price: 55, desc: "Berry blue refresher 🫐" },
+      { name: "Pudina Soda", price: 45, desc: "Cool mint burst 🌿" },
+    ],
+  },
+  burgers: {
+    label: "Burgers & Fries",
+    emoji: "🍔",
+    color: "#f97316",
+    gradient: "linear-gradient(135deg, #f97316 0%, #eab308 100%)",
+    items: [
+      { name: "Classic Burger", price: 90, desc: "Crispy, juicy, perfect" },
+      { name: "Cheese Burger", price: 110, desc: "Double cheese smash" },
+      { name: "Spicy Burger", price: 100, desc: "Extra fiery patty 🌶️" },
+      { name: "Crispy Fries", price: 60, desc: "Golden and perfectly salted" },
+      { name: "Cheese Fries", price: 80, desc: "Loaded with cheese sauce" },
+      { name: "Masala Fries", price: 70, desc: "Desi spiced fries" },
+    ],
+  },
+};
+
+export const categoryOrder = [
+  "bestsellers",
+  "marathi",
+  "ogs",
+  "milkshakes",
+  "milkboba",
+  "soda",
+  "burgers",
+];
+
+export const categoryImages = {
+  bestsellers: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+  marathi:     "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&q=80",
+  ogs:         "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80",
+  milkshakes:  "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
+  milkboba:    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+  soda:        "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=600&q=80",
+  burgers:     "https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&q=80",
+};
